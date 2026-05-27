@@ -4,7 +4,7 @@ from tools.serach import search
 import re
 # ReAct 提示词模板
 REACT_PROMPT_TEMPLATE = """
-请注意，你是一个有能力调用外部工具的智能助手。
+请注意，你是一个有能力调用外部工具的智能助手。当涉及到有关时间的问题时，优先使用可用的工具确定问题中描述的时间后再回答问题。
 
 可用工具如下:
 {tools}

@@ -1,50 +1,181 @@
 # 搜索结果调试文档
 
-此次搜索的关键词是: `小红书今日热搜`
+此次搜索的关键词是: `2024年世界杯赛事 2026年世界杯预测`
 
 ## 原始数据 (JSON)
 
 ```json
 {
     "search_metadata": {
-        "id": "6a168a1371b492afc8a96ef3",
+        "id": "6a16c7bcf9c5e9b35427aa5e",
         "status": "Success",
-        "json_endpoint": "https://serpapi.com/searches/EYvP4xYEUcFdhATKZEKLBg/6a168a1371b492afc8a96ef3.json",
-        "pixel_position_endpoint": "https://serpapi.com/searches/EYvP4xYEUcFdhATKZEKLBg/6a168a1371b492afc8a96ef3.json_with_pixel_position",
-        "created_at": "2026-05-27 06:07:15 UTC",
-        "processed_at": "2026-05-27 06:07:15 UTC",
-        "google_url": "https://www.google.com/search?q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E4%BB%8A%E6%97%A5%E7%83%AD%E6%90%9C&oq=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E4%BB%8A%E6%97%A5%E7%83%AD%E6%90%9C&hl=zh-cn&gl=cn&sourceid=chrome&ie=UTF-8",
-        "raw_html_file": "https://serpapi.com/searches/EYvP4xYEUcFdhATKZEKLBg/6a168a1371b492afc8a96ef3.html",
-        "total_time_taken": 0.76
+        "json_endpoint": "https://serpapi.com/searches/qu4ZI43w-iVYcyj5xeM66w/6a16c7bcf9c5e9b35427aa5e.json",
+        "pixel_position_endpoint": "https://serpapi.com/searches/qu4ZI43w-iVYcyj5xeM66w/6a16c7bcf9c5e9b35427aa5e.json_with_pixel_position",
+        "created_at": "2026-05-27 10:30:20 UTC",
+        "processed_at": "2026-05-27 10:30:20 UTC",
+        "google_url": "https://www.google.com/search?q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&oq=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&hl=zh-cn&gl=cn&sourceid=chrome&ie=UTF-8",
+        "raw_html_file": "https://serpapi.com/searches/qu4ZI43w-iVYcyj5xeM66w/6a16c7bcf9c5e9b35427aa5e.html",
+        "total_time_taken": 8.87
     },
     "search_parameters": {
         "engine": "google",
-        "q": "小红书今日热搜",
+        "q": "2024年世界杯赛事 2026年世界杯预测",
         "google_domain": "google.com",
         "hl": "zh-cn",
         "gl": "cn",
         "device": "desktop"
     },
     "search_information": {
-        "query_displayed": "小红书今日热搜",
-        "total_results": 34,
-        "time_taken_displayed": 0.15,
+        "query_displayed": "2024年世界杯赛事 2026年世界杯预测",
+        "total_results": 1420000,
+        "time_taken_displayed": 0.21,
         "organic_results_state": "Results for exact spelling"
     },
+    "related_questions": [
+        {
+            "question": "2026世界杯附加赛规则？",
+            "type": "featured_snippet",
+            "snippet": "附加赛由六支球队角逐，赛事会分成两条战线，每条战线由三支球队组成，两条战线的冠军晋级世界杯决赛周。 球队会按照国际足联世界排名进行种子排名，每条战线中包括两队非种子队，他们需要先于准决赛中对垒，胜方可晋级到附加赛决赛，对阵种子队一方。",
+            "title": "2026年国际足联世界杯外围赛(洲际附加赛) - 维基百科",
+            "link": "https://zh.wikipedia.org/zh-cn/2026%E5%B9%B4%E5%9C%8B%E9%9A%9B%E8%B6%B3%E5%8D%94%E4%B8%96%E7%95%8C%E7%9B%83%E5%A4%96%E5%9C%8D%E8%B3%BD_(%E6%B4%B2%E9%9A%9B%E9%99%84%E5%8A%A0%E8%B3%BD)",
+            "displayed_link": "https://zh.wikipedia.org › zh-cn › 2026年國際足協世界...",
+            "source_logo": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/DgfRmx2wTbfel3c_pbk7PcMmV80Da321qV5YQ0RRsGY.png",
+            "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgxcFVPWGN3V0VwbmNXcEpVMjh5V1Roc2NWRkxZbmhQZW5kNE1YQmhjazVOWVUxcmVHaGFialIzVmpWdFNXaGtla1YxWTNVdGRWbGFNMnRhU25saWFUZHhZbUpXT1VSb2NXNXBRa2hTYjJkQk1GUkNSbUp4TldKSWR4SVhkamhqVjJGd2FqRkpaVzVpYTJSVlVHeEtOekF5VVRnYUlrRktTMHhHYlV4NmIwaEZjWFZsVm1sR09YSjVaRkV3VDFRM09HTjJlRmd4YUdjIiwiZmN2IjoiMyIsImVpIjoidjhjV2FwajFJZW5ia2RVUGxKNzAyUTgiLCJxYyI6ImMtTXlOakl3TWxGNHVuT0x3cE1kMDU1UDdYazJkNzNDaTYyem4tenFWZ0RLbUtISnZGelU4bXhydDRCQXJSOEh1ejBBIiwicXVlc3Rpb24iOiIyMDI25LiW55WM5p2v6ZmE5Yqg6LWb6KeE5YiZ77yfIiwibGsiOiJHaUF5TURJMklPUzRsdWVWak9hZHJ5RHBtWVRsaXFBZzZMV2JJT2luaE9XSW1RIiwiYnMiOiJjLVB5NEpJM01qQXllN0pqMnZPcFBjX21ybjg1cy1WcDE0SVhXMmVfV043eXRHUG0tejN6SmE3NUdDbEpLWUJVS2NDVktVRFVLUUFWS2tCVWNzVnlhWUxWUE4yNUJhN3M2WndWVHlldmVySmoxZFBaZTUtdTJfWmt4NzZuWGZOQVprNFZNZEtWMG9hcFJ6SVhxRU1Cb2tVQm9rY0Jvb2tyZ0V2cHlZN3VKenNhbm03c1FqUF9aWHVQa1lHeEFjamNfeFpHNmxLcVFJVkFiUTBLUUtXWVJnTlZLNENVYzJWeDZXTTQtT1dpbHBjTm5VQmZQZG5kOEdSbng3UHAyNTQyekh5NnAtSHA4bTZROFUtU2pVeWtqTEE0RzZJUEhCd1FuUW9RclFvUXZRS01BQSIsImlkIjoiZmNfdjhjV2FwajFJZW5ia2RVUGxKNzAyUThfMiJ9",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgxcFVPWGN3V0VwbmNXcEpVMjh5V1Roc2NWRkxZbmhQZW5kNE1YQmhjazVOWVUxcmVHaGFialIzVmpWdFNXaGtla1YxWTNVdGRWbGFNMnRhU25saWFUZHhZbUpXT1VSb2NXNXBRa2hTYjJkQk1GUkNSbUp4TldKSWR4SVhkamhqVjJGd2FqRkpaVzVpYTJSVlVHeEtOekF5VVRnYUlrRktTMHhHYlV4NmIwaEZjWFZsVm1sR09YSjVaRkV3VDFRM09HTjJlRmd4YUdjIiwiZmN2IjoiMyIsImVpIjoidjhjV2FwajFJZW5ia2RVUGxKNzAyUTgiLCJxYyI6ImMtTXlOakl3TWxGNHVuT0x3cE1kMDU1UDdYazJkNzNDaTYyem4tenFWZ0RLbUtISnZGelU4bXhydDRCQXJSOEh1ejBBIiwicXVlc3Rpb24iOiIyMDI25LiW55WM5p2v6ZmE5Yqg6LWb6KeE5YiZ77yfIiwibGsiOiJHaUF5TURJMklPUzRsdWVWak9hZHJ5RHBtWVRsaXFBZzZMV2JJT2luaE9XSW1RIiwiYnMiOiJjLVB5NEpJM01qQXllN0pqMnZPcFBjX21ybjg1cy1WcDE0SVhXMmVfV043eXRHUG0tejN6SmE3NUdDbEpLWUJVS2NDVktVRFVLUUFWS2tCVWNzVnlhWUxWUE4yNUJhN3M2WndWVHlldmVySmoxZFBaZTUtdTJfWmt4NzZuWGZOQVprNFZNZEtWMG9hcFJ6SVhxRU1Cb2tVQm9rY0Jvb2tyZ0V2cHlZN3VKenNhbm03c1FqUF9aWHVQa1lHeEFjamNfeFpHNmxLcVFJVkFiUTBLUUtXWVJnTlZLNENVYzJWeDZXTTQtT1dpbHBjTm5VQmZQZG5kOEdSbng3UHAyNTQyekh5NnAtSHA4bTZROFUtU2pVeWtqTEE0RzZJUEhCd1FuUW9RclFvUXZRS01BQSIsImlkIjoiZmNfdjhjV2FwajFJZW5ia2RVUGxKNzAyUThfMiJ9"
+        },
+        {
+            "question": "2026 年世界杯在哪个国家举办？",
+            "type": "featured_snippet",
+            "snippet": "世界杯主办国家",
+            "table": [
+                [
+                    "主办国",
+                    "所属洲",
+                    "年份"
+                ],
+                [
+                    "卡塔尔",
+                    "亚洲",
+                    "2022年"
+                ],
+                [
+                    "加拿大 美国 墨西哥",
+                    "北美洲",
+                    "2026年"
+                ],
+                [
+                    "西班牙 葡萄牙 摩洛哥 开幕战： 阿根廷 乌拉圭 巴拉圭",
+                    "欧洲、非洲和南美洲",
+                    "2030年"
+                ],
+                [
+                    "沙特阿拉伯",
+                    "亚洲",
+                    "2034年"
+                ]
+            ],
+            "formatted": [
+                {
+                    "主办国": "卡塔尔",
+                    "所属洲": "亚洲",
+                    "年份": "2022年"
+                },
+                {
+                    "主办国": "加拿大 美国 墨西哥",
+                    "所属洲": "北美洲",
+                    "年份": "2026年"
+                },
+                {
+                    "主办国": "西班牙 葡萄牙 摩洛哥 开幕战： 阿根廷 乌拉圭 巴拉圭",
+                    "所属洲": "欧洲、非洲和南美洲",
+                    "年份": "2030年"
+                },
+                {
+                    "主办国": "沙特阿拉伯",
+                    "所属洲": "亚洲",
+                    "年份": "2034年"
+                }
+            ],
+            "title": "国际足联世界杯主办国家 - 维基百科",
+            "link": "https://zh.wikipedia.org/zh-cn/%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%96%E7%95%8C%E6%9D%AF%E4%B8%BB%E5%8A%9E%E5%9B%BD%E5%AE%B6",
+            "displayed_link": "https://zh.wikipedia.org › zh-cn › 国际足联世界杯主办...",
+            "source_logo": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/DgfRmx2wTbfel3c_pbk7Pfabz_-bYDN5ultmrRVgOPQ.png",
+            "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgxcFVPWGN3V0VwbmNXcEpVMjh5V1Roc2NWRkxZbmhQZW5kNE1YQmhjazVOWVUxcmVHaGFialIzVmpWdFNXaGtla1YxWTNVdGRWbGFNMnRhU25saWFUZHhZbUpXT1VSb2NXNXBRa2hTYjJkQk1GUkNSbUp4TldKSWR4SVhkamhqVjJGd2FqRkpaVzVpYTJSVlVHeEtOekF5VVRnYUlrRktTMHhHYlV4NmIwaEZjWFZsVm1sR09YSjVaRkV3VDFRM09HTjJlRmd4YUdjIiwiZmN2IjoiMyIsImVpIjoidjhjV2FwajFJZW5ia2RVUGxKNzAyUTgiLCJxYyI6ImMtTXlOakl3TWxGNHVuT0x3cE1kMDU1UDdYazJkNzNDaTYyem4tenFWZ0RLbUtISnZGelU4bXhydDRCQXJSOEh1ejBBIiwicXVlc3Rpb24iOiIyMDI2IOW5tOS4lueVjOadr+WcqOWTquS4quWbveWutuS4vuWKnu+8nyIsImxrIjoiR2lzeU1ESTJJT1c1dENEa3VKYm5sWXptbmE4ZzVaeW9JT1dUcXVTNHFpRGxtNzNscnJZZzVMaS01WXFlIiwiYnMiOiJjLVB5NEpJM01qQXllN0pqMnZPcFBjX21ybjg1cy1WcDE0SVhXMmVfV043eXRHUG0tejN6SmE3NUdDbEpLWUJVS2NDVktVRFVLUUFWS2tCVWNzVnlhWUxWUE4yNUJhN3M2WndWVHlldmVySmoxZFBaZTUtdTJfWmt4NzZuWGZOQVprNFZNZEtWMG9hcFJ6SVhxRU1Cb2tVQm9rY0Jvb2tyZ0V2cHlZN3VKenNhbm03c1FqUF9aWHVQa1lHeEFjamNfeFpHNmxLcVFJVkFiUTBLUUtXWVJnTlZLNENVYzJWeDZXTTQtT1dpbHBjTm5VQmZQZG5kOEdSbng3UHAyNTQyekh5NnAtSHA4bTZROFUtU2pVeWtqTEE0RzZJUEhCd1FuUW9RclFvUXZRS01BQSIsImlkIjoiZmNfdjhjV2FwajFJZW5ia2RVUGxKNzAyUThfMiJ9",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgxcFVPWGN3V0VwbmNXcEpVMjh5V1Roc2NWRkxZbmhQZW5kNE1YQmhjazVOWVUxcmVHaGFialIzVmpWdFNXaGtla1YxWTNVdGRWbGFNMnRhU25saWFUZHhZbUpXT1VSb2NXNXBRa2hTYjJkQk1GUkNSbUp4TldKSWR4SVhkamhqVjJGd2FqRkpaVzVpYTJSVlVHeEtOekF5VVRnYUlrRktTMHhHYlV4NmIwaEZjWFZsVm1sR09YSjVaRkV3VDFRM09HTjJlRmd4YUdjIiwiZmN2IjoiMyIsImVpIjoidjhjV2FwajFJZW5ia2RVUGxKNzAyUTgiLCJxYyI6ImMtTXlOakl3TWxGNHVuT0x3cE1kMDU1UDdYazJkNzNDaTYyem4tenFWZ0RLbUtISnZGelU4bXhydDRCQXJSOEh1ejBBIiwicXVlc3Rpb24iOiIyMDI2IOW5tOS4lueVjOadr%2BWcqOWTquS4quWbveWutuS4vuWKnu%2B8nyIsImxrIjoiR2lzeU1ESTJJT1c1dENEa3VKYm5sWXptbmE4ZzVaeW9JT1dUcXVTNHFpRGxtNzNscnJZZzVMaS01WXFlIiwiYnMiOiJjLVB5NEpJM01qQXllN0pqMnZPcFBjX21ybjg1cy1WcDE0SVhXMmVfV043eXRHUG0tejN6SmE3NUdDbEpLWUJVS2NDVktVRFVLUUFWS2tCVWNzVnlhWUxWUE4yNUJhN3M2WndWVHlldmVySmoxZFBaZTUtdTJfWmt4NzZuWGZOQVprNFZNZEtWMG9hcFJ6SVhxRU1Cb2tVQm9rY0Jvb2tyZ0V2cHlZN3VKenNhbm03c1FqUF9aWHVQa1lHeEFjamNfeFpHNmxLcVFJVkFiUTBLUUtXWVJnTlZLNENVYzJWeDZXTTQtT1dpbHBjTm5VQmZQZG5kOEdSbng3UHAyNTQyekh5NnAtSHA4bTZROFUtU2pVeWtqTEE0RzZJUEhCd1FuUW9RclFvUXZRS01BQSIsImlkIjoiZmNfdjhjV2FwajFJZW5ia2RVUGxKNzAyUThfMiJ9"
+        },
+        {
+            "question": "下一届世界杯在哪里2030？",
+            "type": "featured_snippet",
+            "snippet": "新华社日内瓦12月11日电（记者单磊）国际足联11日在线上举行特别大会，全部211个国际足联会员协会出席。 大会确认，2030年男足世界杯比赛将由摩洛哥、葡萄牙和西班牙联合举办，2034年男足世界杯比赛将在沙特阿拉伯举办。 经过多方协调，两届世界杯都只剩下唯一申办方，因此最终结果也没有悬念。",
+            "title": "2030和2034年国际足联世界杯比赛举办地确定-新华网",
+            "date": "2024年12月12日",
+            "link": "http://www.news.cn/20241212/b585a9df54864d30b80948b4c421fe0c/c.html",
+            "displayed_link": "http://www.news.cn › 20241212",
+            "source_logo": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/DgfRmx2wTbfel3c_pbk7PfN1iJ5auclamDb5yJtxaLM.png",
+            "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgxcFVPWGN3V0VwbmNXcEpVMjh5V1Roc2NWRkxZbmhQZW5kNE1YQmhjazVOWVUxcmVHaGFialIzVmpWdFNXaGtla1YxWTNVdGRWbGFNMnRhU25saWFUZHhZbUpXT1VSb2NXNXBRa2hTYjJkQk1GUkNSbUp4TldKSWR4SVhkamhqVjJGd2FqRkpaVzVpYTJSVlVHeEtOekF5VVRnYUlrRktTMHhHYlV4NmIwaEZjWFZsVm1sR09YSjVaRkV3VDFRM09HTjJlRmd4YUdjIiwiZmN2IjoiMyIsImVpIjoidjhjV2FwajFJZW5ia2RVUGxKNzAyUTgiLCJxYyI6ImMtTXlOakl3TWxGNHVuT0x3cE1kMDU1UDdYazJkNzNDaTYyem4tenFWZ0RLbUtISnZGelU4bXhydDRCQXJSOEh1ejBBIiwicXVlc3Rpb24iOiLkuIvkuIDlsYrkuJbnlYzmna/lnKjlk6rph4wyMDMw77yfIiwibGsiOiJHaVhrdUlzZzVMaUFJT1d4aWlEa3VKYm5sWXptbmE4ZzVaeW9JT1dUcXVtSGpDQXlNRE13IiwiYnMiOiJjLVB5NEpJM01qQXllN0pqMnZPcFBjX21ybjg1cy1WcDE0SVhXMmVfV043eXRHUG0tejN6SmE3NUdDbEpLWUJVS2NDVktVRFVLUUFWS2tCVWNzVnlhWUxWUE4yNUJhN3M2WndWVHlldmVySmoxZFBaZTUtdTJfWmt4NzZuWGZOQVprNFZNZEtWMG9hcFJ6SVhxRU1Cb2tVQm9rY0Jvb2tyZ0V2cHlZN3VKenNhbm03c1FqUF9aWHVQa1lHeEFjamNfeFpHNmxLcVFJVkFiUTBLUUtXWVJnTlZLNENVYzJWeDZXTTQtT1dpbHBjTm5VQmZQZG5kOEdSbng3UHAyNTQyekh5NnAtSHA4bTZROFUtU2pVeWtqTEE0RzZJUEhCd1FuUW9RclFvUXZRS01BQSIsImlkIjoiZmNfdjhjV2FwajFJZW5ia2RVUGxKNzAyUThfMiJ9",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgxcFVPWGN3V0VwbmNXcEpVMjh5V1Roc2NWRkxZbmhQZW5kNE1YQmhjazVOWVUxcmVHaGFialIzVmpWdFNXaGtla1YxWTNVdGRWbGFNMnRhU25saWFUZHhZbUpXT1VSb2NXNXBRa2hTYjJkQk1GUkNSbUp4TldKSWR4SVhkamhqVjJGd2FqRkpaVzVpYTJSVlVHeEtOekF5VVRnYUlrRktTMHhHYlV4NmIwaEZjWFZsVm1sR09YSjVaRkV3VDFRM09HTjJlRmd4YUdjIiwiZmN2IjoiMyIsImVpIjoidjhjV2FwajFJZW5ia2RVUGxKNzAyUTgiLCJxYyI6ImMtTXlOakl3TWxGNHVuT0x3cE1kMDU1UDdYazJkNzNDaTYyem4tenFWZ0RLbUtISnZGelU4bXhydDRCQXJSOEh1ejBBIiwicXVlc3Rpb24iOiLkuIvkuIDlsYrkuJbnlYzmna%2FlnKjlk6rph4wyMDMw77yfIiwibGsiOiJHaVhrdUlzZzVMaUFJT1d4aWlEa3VKYm5sWXptbmE4ZzVaeW9JT1dUcXVtSGpDQXlNRE13IiwiYnMiOiJjLVB5NEpJM01qQXllN0pqMnZPcFBjX21ybjg1cy1WcDE0SVhXMmVfV043eXRHUG0tejN6SmE3NUdDbEpLWUJVS2NDVktVRFVLUUFWS2tCVWNzVnlhWUxWUE4yNUJhN3M2WndWVHlldmVySmoxZFBaZTUtdTJfWmt4NzZuWGZOQVprNFZNZEtWMG9hcFJ6SVhxRU1Cb2tVQm9rY0Jvb2tyZ0V2cHlZN3VKenNhbm03c1FqUF9aWHVQa1lHeEFjamNfeFpHNmxLcVFJVkFiUTBLUUtXWVJnTlZLNENVYzJWeDZXTTQtT1dpbHBjTm5VQmZQZG5kOEdSbng3UHAyNTQyekh5NnAtSHA4bTZROFUtU2pVeWtqTEE0RzZJUEhCd1FuUW9RclFvUXZRS01BQSIsImlkIjoiZmNfdjhjV2FwajFJZW5ia2RVUGxKNzAyUThfMiJ9"
+        },
+        {
+            "question": "2026 年世界杯预选赛什么时候开始？",
+            "type": "featured_snippet",
+            "snippet": "2026年国际足联世界杯预选赛",
+            "table": [
+                [
+                    "赛事资料"
+                ],
+                [
+                    "比赛日期",
+                    "2023年9月7日–2026年3月31日"
+                ],
+                [
+                    "参赛队数",
+                    "206 队（来自6个大洲）"
+                ],
+                [
+                    "赛事统计"
+                ],
+                [
+                    "比赛场数",
+                    "883 场"
+                ]
+            ],
+            "formatted": {
+                "赛事资料": {
+                    "比赛日期": "2023年9月7日–2026年3月31日",
+                    "参赛队数": "206 队（来自6个大洲）"
+                },
+                "赛事统计": {
+                    "比赛场数": "883 场"
+                }
+            },
+            "title": "2026年国际足联世界杯预选赛 - 维基百科",
+            "link": "https://zh.wikipedia.org/zh-cn/2026%E5%B9%B4%E5%9C%8B%E9%9A%9B%E8%B6%B3%E5%8D%94%E4%B8%96%E7%95%8C%E7%9B%83%E5%A4%96%E5%9C%8D%E8%B3%BD",
+            "displayed_link": "https://zh.wikipedia.org › 2026年國際足協世界盃外圍賽",
+            "source_logo": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/DgfRmx2wTbfel3c_pbk7PcA-UYdfrJzv1l1_3CnHiGw.png",
+            "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgxcFVPWGN3V0VwbmNXcEpVMjh5V1Roc2NWRkxZbmhQZW5kNE1YQmhjazVOWVUxcmVHaGFialIzVmpWdFNXaGtla1YxWTNVdGRWbGFNMnRhU25saWFUZHhZbUpXT1VSb2NXNXBRa2hTYjJkQk1GUkNSbUp4TldKSWR4SVhkamhqVjJGd2FqRkpaVzVpYTJSVlVHeEtOekF5VVRnYUlrRktTMHhHYlV4NmIwaEZjWFZsVm1sR09YSjVaRkV3VDFRM09HTjJlRmd4YUdjIiwiZmN2IjoiMyIsImVpIjoidjhjV2FwajFJZW5ia2RVUGxKNzAyUTgiLCJxYyI6ImMtTXlOakl3TWxGNHVuT0x3cE1kMDU1UDdYazJkNzNDaTYyem4tenFWZ0RLbUtISnZGelU4bXhydDRCQXJSOEh1ejBBIiwicXVlc3Rpb24iOiIyMDI2IOW5tOS4lueVjOadr+mihOmAiei1m+S7gOS5iOaXtuWAmeW8gOWni++8nyIsImxrIjoiR2pJeU1ESTJJT1c1dENEa3VKYm5sWXptbmE4ZzZhS0U2WUNKSU9pMW15RGt1NERrdVlnZzVwZTI1WUNaSU9XOGdPV25pdyIsImJzIjoiYy1QeTRKSTNNakF5ZTdKajJ2T3BQY19tcm44NXMtVnAxNElYVzJlX1dON3l0R1BtLXozekphNzVHQ2xKS1lCVUtjQ1ZLVURVS1FBVktrQlVjc1Z5YVlMVlBOMjVCYTdzNlp3VlR5ZXZlckpqMWRQWmU1LXUyX1preDc2blhmTkFaazRWTWRLVjBvYXBSeklYcUVNQm9rVUJva2NCb29rcmdFdnB5WTd1SnpzYW5tN3NRalBfWlh1UGtZR3hBY2pjX3haRzZsS3FRSVZBYlEwS1FLV1lSZ05WSzRDVWMyVng2V000LU9XaWxwY05uVUJmUGRuZDhHUm54N1BwMjU0MnpIeTZwLUhwOG02UThVLVNqVXlrakxBNEc2SVBIQndRblFvUXJRb1F2UUtNQUEiLCJpZCI6ImZjX3Y4Y1dhcGoxSWVuYmtkVVBsSjcwMlE4XzIifQ==",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgxcFVPWGN3V0VwbmNXcEpVMjh5V1Roc2NWRkxZbmhQZW5kNE1YQmhjazVOWVUxcmVHaGFialIzVmpWdFNXaGtla1YxWTNVdGRWbGFNMnRhU25saWFUZHhZbUpXT1VSb2NXNXBRa2hTYjJkQk1GUkNSbUp4TldKSWR4SVhkamhqVjJGd2FqRkpaVzVpYTJSVlVHeEtOekF5VVRnYUlrRktTMHhHYlV4NmIwaEZjWFZsVm1sR09YSjVaRkV3VDFRM09HTjJlRmd4YUdjIiwiZmN2IjoiMyIsImVpIjoidjhjV2FwajFJZW5ia2RVUGxKNzAyUTgiLCJxYyI6ImMtTXlOakl3TWxGNHVuT0x3cE1kMDU1UDdYazJkNzNDaTYyem4tenFWZ0RLbUtISnZGelU4bXhydDRCQXJSOEh1ejBBIiwicXVlc3Rpb24iOiIyMDI2IOW5tOS4lueVjOadr%2BmihOmAiei1m%2BS7gOS5iOaXtuWAmeW8gOWni%2B%2B8nyIsImxrIjoiR2pJeU1ESTJJT1c1dENEa3VKYm5sWXptbmE4ZzZhS0U2WUNKSU9pMW15RGt1NERrdVlnZzVwZTI1WUNaSU9XOGdPV25pdyIsImJzIjoiYy1QeTRKSTNNakF5ZTdKajJ2T3BQY19tcm44NXMtVnAxNElYVzJlX1dON3l0R1BtLXozekphNzVHQ2xKS1lCVUtjQ1ZLVURVS1FBVktrQlVjc1Z5YVlMVlBOMjVCYTdzNlp3VlR5ZXZlckpqMWRQWmU1LXUyX1preDc2blhmTkFaazRWTWRLVjBvYXBSeklYcUVNQm9rVUJva2NCb29rcmdFdnB5WTd1SnpzYW5tN3NRalBfWlh1UGtZR3hBY2pjX3haRzZsS3FRSVZBYlEwS1FLV1lSZ05WSzRDVWMyVng2V000LU9XaWxwY05uVUJmUGRuZDhHUm54N1BwMjU0MnpIeTZwLUhwOG02UThVLVNqVXlrakxBNEc2SVBIQndRblFvUXJRb1F2UUtNQUEiLCJpZCI6ImZjX3Y4Y1dhcGoxSWVuYmtkVVBsSjcwMlE4XzIifQ%3D%3D"
+        }
+    ],
     "organic_results": [
         {
             "position": 1,
-            "title": "小红书‧ 热榜",
-            "link": "https://tophub.today/n/L4MdA5ldxD",
-            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://tophub.today/n/L4MdA5ldxD&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQFnoECB4QAQ",
-            "displayed_link": "https://tophub.today › ...",
-            "favicon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUCvu8RL3bKSj3kRkrH0j_vM.png",
-            "snippet": "1. 用万能旅行拍照姿势美美出片. 928.1w ; 2. 耗时三年拍下古诗词里的中国. 916.4w ; 3. 我拍到了海鸥雨. 900.6w ; 4. 超日常美食教程速来get. 874.7w ; 5. 定格这一刻的日照 ...",
+            "title": "世界杯10大夺冠热门：西班牙第1法国第2 阿根廷第4巴西第7",
+            "link": "https://www.shangbaoindonesia.com/read/2025/12/05/sports-1764941023",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.shangbaoindonesia.com/read/2025/12/05/sports-1764941023&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQFnoECA4QAQ",
+            "displayed_link": "https://www.shangbaoindonesia.com › read › 2025/12/05",
+            "favicon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kXEtUPD3-zB4Ki6lm7axNks.png",
+            "date": "2025年12月5日",
+            "snippet": "世界杯10大夺冠热门：西班牙第1法国第2 阿根廷第4巴西第7 2026年世界杯小组赛抽签仪式进行。48队（目前42队锁定席位）将揭晓命运。美加墨世界杯，哪些球队 ...",
+            "snippet_highlighted_words": [
+                "世界杯",
+                "2026年世界杯",
+                "世界杯"
+            ],
             "about_this_result": {
                 "source": {
-                    "description": "1. 用万能旅行拍照姿势美美出片. 928.1w ; 2. 耗时三年拍下古诗词里的中国. 916.4w ; 3. 我拍到了海鸥雨. 900.6w ; 4. 超日常美食教程速来get. 874.7w ; 5. 定格这一刻的日照 ...",
-                    "source_info_link": "https://tophub.today/n/L4MdA5ldxD",
-                    "icon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUI2gtQ1bfj09ls5HqLvcxmaqlT6nYdPXjrm-7d6TZid6.png"
+                    "description": "世界杯10大夺冠热门：西班牙第1法国第2 阿根廷第4巴西第7 2026年世界杯小组赛抽签仪式进行。48队（目前42队锁定席位）将揭晓命运。美加墨世界杯\n，哪些球队 ...",
+                    "source_info_link": "https://www.shangbaoindonesia.com/read/2025/12/05/sports-1764941023",
+                    "icon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kQkcCHuAVB9IiaGKBGHMkkH8T9kGAyOOVQamI6fjpLIl.png"
                 },
                 "languages": [
                     "zh"
@@ -53,26 +184,29 @@
                     "CN"
                 ]
             },
-            "about_page_link": "https://www.google.com/search?q=About+https://tophub.today/n/L4MdA5ldxD&tbm=ilp",
-            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftophub.today%2Fn%2FL4MdA5ldxD",
-            "source": "今日热榜"
+            "about_page_link": "https://www.google.com/search?q=About+https://www.shangbaoindonesia.com/read/2025/12/05/sports-1764941023&tbm=ilp",
+            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.shangbaoindonesia.com%2Fread%2F2025%2F12%2F05%2Fsports-1764941023",
+            "source": "Shangbao Indonesia"
         },
         {
             "position": 2,
-            "title": "今日热榜- 小红书",
-            "link": "https://rebang.today/?tab=xiaohongshu",
-            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://rebang.today/%3Ftab%3Dxiaohongshu&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQFnoECBwQAQ",
-            "displayed_link": "https://rebang.today › ...",
-            "favicon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUA_j2qq5ZRR7Yvvyy1Fcdwc.png",
-            "snippet": "耗时三年拍下古诗词里的中国. 热. 909.7w. 3. 我拍到了海鸥雨. 892.6w. 4. 超日常美食教程速来get. 869.3w. 5. 定格这一刻的日照金山. 858.5w.",
+            "title": "AI能预测世界杯，但无法读懂足球",
+            "link": "http://www.news.cn/sports/20260527/45a1f2cefd374870ba7f5963cf991216/c.html",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=http://www.news.cn/sports/20260527/45a1f2cefd374870ba7f5963cf991216/c.html&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQFnoECAgQAQ",
+            "displayed_link": "http://www.news.cn › sports › 20260527",
+            "favicon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kYKI8_b0kb0ubRpGQ6Li3PM.png",
+            "date": "52分钟前",
+            "snippet": "六款AI大模型预测美加墨世界杯冠军的答案惊人一致：西班牙队。 支撑这一判断的逻辑也高度趋同：2024年欧锦赛冠军的光环、31场不败的惯性、亚马尔与佩 ...",
             "snippet_highlighted_words": [
-                "古诗词里的中国"
+                "预测",
+                "世界杯",
+                "2024年"
             ],
             "about_this_result": {
                 "source": {
-                    "description": "耗时三年拍下古诗词里的中国. 热. 909.7w. 3. 我拍到了海鸥雨. 892.6w. 4. 超日常美食教程速来get. 869.3w. 5. 定格这一刻的日照金山. 858.5w.",
-                    "source_info_link": "https://rebang.today/?tab=xiaohongshu",
-                    "icon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUOHRZ7hrGUJZYOpNqfQDUE2CcyKrJd1e5vbahsLEHRQc.png"
+                    "description": "六款AI大模型预测美加墨世界杯冠军的答案惊人一致：西班牙队。 支撑这一判断的逻辑也高度趋同：2024年\n欧锦赛冠军的光环、31场不败的惯性、亚马尔与佩 ...",
+                    "source_info_link": "http://www.news.cn/sports/20260527/45a1f2cefd374870ba7f5963cf991216/c.html",
+                    "icon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kdnywT_O047WRkvDFZFGzOzAKYnpeHekacS0aCePKvJt.png"
                 },
                 "languages": [
                     "zh"
@@ -81,23 +215,24 @@
                     "CN"
                 ]
             },
-            "about_page_link": "https://www.google.com/search?q=About+https://rebang.today/?tab=xiaohongshu&tbm=ilp",
-            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frebang.today%2F%3Ftab%3Dxiaohongshu",
-            "source": "全站热榜"
+            "about_page_link": "https://www.google.com/search?q=About+http://www.news.cn/sports/20260527/45a1f2cefd374870ba7f5963cf991216/c.html&tbm=ilp",
+            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+http%3A%2F%2Fwww.news.cn%2Fsports%2F20260527%2F45a1f2cefd374870ba7f5963cf991216%2Fc.html",
+            "source": "新华网"
         },
         {
             "position": 3,
-            "title": "小红书数据 - 新榜",
-            "link": "https://xh.newrank.cn/",
-            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://xh.newrank.cn/&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQFnoECB0QAQ",
-            "displayed_link": "https://xh.newrank.cn",
-            "favicon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUNSfkWWrn_Q_LE-aB8F3vGo.png",
-            "snippet": "更多更好的KOL自媒体，品效合一的传播销售方案，尽在新榜：微信微博广告营销、新榜有赚平台、电商导购、数据咨询……",
+            "title": "大胆预测一下，你认为谁将会成为2026年世界杯冠军？",
+            "link": "https://www.zhihu.com/question/617190954",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.zhihu.com/question/617190954&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQFnoECAkQAQ",
+            "displayed_link": "https://www.zhihu.com › question",
+            "favicon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kfYYAkpS8-GXBh8IPRupDjk.png",
+            "date": "2023年8月13日",
+            "snippet": "当然，如果你赛前能知道巴西和阿根廷足球层面比较对立，巴西绝不允许阿根廷在自己本土夺冠。 那年冠军锁定目标范围会很容易的，因为你还可以参考主流机构的 ...",
             "about_this_result": {
                 "source": {
-                    "description": "更多更好的KOL自媒体，品效合一的传播销售方案，尽在新榜：微信微博广告营销、新榜有赚平台、电商导购、数据咨询……",
-                    "source_info_link": "https://xh.newrank.cn/",
-                    "icon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUL2KNU-qjKT-6jMjKeIaj_O4RMaAE759wm56W6ATDYqb.png"
+                    "description": "当然，如果你赛前能知道巴西和阿根廷足球层面比较对立，巴西绝不允许阿根廷在自己本土夺冠。 那年冠军锁定目标范围会很容易的，因为你还可以参考主流机构的 ...",
+                    "source_info_link": "https://www.zhihu.com/question/617190954",
+                    "icon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kXLu_14Cg0be3_8GBOBHNy4cCqUrI219IV2P4L9jDeyW.png"
                 },
                 "languages": [
                     "zh"
@@ -106,29 +241,33 @@
                     "CN"
                 ]
             },
-            "about_page_link": "https://www.google.com/search?q=About+https://xh.newrank.cn/&tbm=ilp",
-            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fxh.newrank.cn%2F",
-            "source": "新榜"
+            "about_page_link": "https://www.google.com/search?q=About+https://www.zhihu.com/question/617190954&tbm=ilp",
+            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.zhihu.com%2Fquestion%2F617190954",
+            "missing": [
+                "2024"
+            ],
+            "must_include": {
+                "word": "2024",
+                "link": "https://www.google.com/search?sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&q=%222024%22+%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sa=X&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ5t4CegQIGBAB"
+            },
+            "source": "知乎"
         },
         {
             "position": 4,
-            "title": "小红书实时热搜排行榜在哪看？热门笔记技巧来了",
-            "link": "https://www.bilibili.com/read/cv16539767/",
-            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bilibili.com/read/cv16539767/&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQFnoECCMQAQ",
-            "displayed_link": "https://www.bilibili.com › read",
-            "favicon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUPz7OScZersSsQY57xUOl7g.jpeg",
-            "snippet": "即时热榜是一个聚合类的热点热榜网，可以一站看遍全网热点，其中就包括小红书的每日实时热点热搜排行榜，我们可以直接在首页找到相关热点热搜榜，或者是搜索关键词“小红书”， ...",
+            "title": "2026世界杯预测推荐官方最新网址﻿-WORLD CUP 2026",
+            "link": "https://sites.google.com/view/a2pvxh/",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://sites.google.com/view/a2pvxh/&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQFnoECA0QAQ",
+            "displayed_link": "https://sites.google.com › view",
+            "snippet": "针对2026世界杯预测推荐官方最新网址在2026周期的安排，本届赛事在规模和结构上都呈现出显著调整。参赛球队规模扩大，将有更多国家和地区有机会进入决赛圈阶段。这一扩容政策 ...",
             "snippet_highlighted_words": [
-                "小红书",
-                "热搜",
-                "热搜",
-                "小红书"
+                "2026世界杯预测",
+                "2026",
+                "赛事"
             ],
             "about_this_result": {
                 "source": {
-                    "description": "即时热榜是一个聚合类的热点热榜网，可以一站看遍全网热点，其中就包括小红书的每日实时热点热搜排行榜，我们可以直接在首页找到相关热点热搜\n榜，或者是搜索关键词“小红书”， ...",
-                    "source_info_link": "https://www.bilibili.com/read/cv16539767/",
-                    "icon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUBKYLwmjTZT4BW_G6T1MdLaLE5Rp6iLMIA-b78QD0JxC.jpeg"
+                    "description": "针对2026世界杯预测推荐官方最新网址在2026周期的安排，本届赛事\n在规模和结构上都呈现出显著调整。参赛球队规模扩大，将有更多国家和地区有机会进入决赛圈阶段。这一扩容政策 ...",
+                    "source_info_link": "https://sites.google.com/view/a2pvxh/"
                 },
                 "languages": [
                     "zh"
@@ -137,56 +276,141 @@
                     "CN"
                 ]
             },
-            "about_page_link": "https://www.google.com/search?q=About+https://www.bilibili.com/read/cv16539767/&tbm=ilp",
-            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bilibili.com%2Fread%2Fcv16539767%2F",
-            "source": "Bilibili"
+            "about_page_link": "https://www.google.com/search?q=About+https://sites.google.com/view/a2pvxh/&tbm=ilp",
+            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsites.google.com%2Fview%2Fa2pvxh%2F",
+            "missing": [
+                "2024"
+            ],
+            "must_include": {
+                "word": "2024",
+                "link": "https://www.google.com/search?sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&q=%222024%22+%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sa=X&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ5t4CegQIHxAB"
+            },
+            "source": "Google"
         },
         {
             "position": 5,
-            "title": "小红书",
-            "link": "https://www.xiaohongshu.com/explore?channel_type=web_note_detail_r10",
-            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.xiaohongshu.com/explore%3Fchannel_type%3Dweb_note_detail_r10&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQFnoECCQQAQ",
-            "displayed_link": "https://www.xiaohongshu.com › explore",
-            "snippet": "没有此网页的信息。",
+            "title": "48 強大亂鬥！2026世界盃12小組，每隊150字快速介紹與排名 ...",
+            "link": "https://www.youtube.com/watch?v=AUmnATHqoYU",
+            "displayed_link": "30.5万+ 次观看 · 5个月前",
+            "thumbnail": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kVJGbedSdWcn0xoNO5Z3imM.jpeg",
+            "favicon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kd6eJHMLlSxWKJqO9_vgcVQ.png",
+            "snippet": "... 2026世界盃#世界盃#葡萄牙#挪威#c羅#梅西#歐冠#姆巴佩#哈蘭德#德國#阿根廷#意大利#英格兰#2026世界杯#世界杯 ... 從1966到2026年：足球發源地英格蘭 ...",
+            "duration": "30:26",
+            "key_moments": [
+                {
+                    "time": "00:00",
+                    "title": "開場介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=0",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo4O8iBcaSiogaIUgbwBBtBapwBxYIQDfNTCQu0WwQMw&s"
+                },
+                {
+                    "time": "01:28",
+                    "title": "2026世界盃A組介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=88",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRBWtwBPYnremwMRrOdDlcBdjpSszjkNYl435aFQR4Wg&s"
+                },
+                {
+                    "time": "03:51",
+                    "title": "2026世界盃B組介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=231",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDxHZ9dmgs9KYkZzPMT_ODu_ABCJSsnDXvqTiR2e4VWQ&s"
+                },
+                {
+                    "time": "05:57",
+                    "title": "2026世界盃C組介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=357",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYVhrse-xxf4G7QVsOXvzKzGNnKxU2tko8tOKU8C_bdg&s"
+                },
+                {
+                    "time": "08:37",
+                    "title": "2026世界盃D組介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=517",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzbOKrhRz2CK0j5xwz2Uu8ARqncEgWkhUN0IivJs5sig&s"
+                },
+                {
+                    "time": "11:03",
+                    "title": "2026世界盃E組介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=663",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxsx_Q6ca78fkoTq8Cja3gay3-djY6SF5meUj1pfwQWA&s"
+                },
+                {
+                    "time": "13:34",
+                    "title": "2026世界盃F組介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=814",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStE8FXHTjrULDg-18-jOxTMCbzVn4hIO1Tn55z2FQYwQ&s"
+                },
+                {
+                    "time": "15:39",
+                    "title": "2026世界盃G組介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=939",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCzXWttJebpO_dqD_yL1M3Tn8Nsr2wouxFvHOSpSQ8Lg&s"
+                },
+                {
+                    "time": "18:13",
+                    "title": "2026世界盃H組介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=1093",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB1QQ356E8ceM7GlPD4O-weF0aOTVsYuHG1nJuEjz6EA&s"
+                },
+                {
+                    "time": "20:32",
+                    "title": "2026世界盃I組介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=1232",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfbyWl_egrMDQlgeBnROzFSnBY3QqmoiNwbVAcVEVZ_A&s"
+                },
+                {
+                    "time": "22:50",
+                    "title": "2026世界盃J組介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=1370",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrHLsmWRuKSAbxz7XNyOeCg3wOQuRExAKBa0NFVbcYDw&s"
+                },
+                {
+                    "time": "25:20",
+                    "title": "2026世界盃K組介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=1520",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3AYUFKVQJLtb4V5ikGsUhsL1QrHOApqubvIBFsaWPFQ&s"
+                },
+                {
+                    "time": "27:32",
+                    "title": "2026世界盃L組介紹",
+                    "link": "https://www.youtube.com/watch?v=AUmnATHqoYU&t=1652",
+                    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqKhhC8jSWANaGMp9DCYqvtbg3Ax3H1PjL1JCnTRkVBA&s"
+                }
+            ],
             "about_this_result": {
                 "source": {
-                    "source_info_link": "https://www.xiaohongshu.com/explore?channel_type=web_note_detail_r10"
-                },
-                "languages": [
-                    "zh"
-                ],
-                "regions": [
-                    "CN"
-                ]
+                    "description": "... 2026世界盃#世界盃#葡萄牙#挪威#c羅#梅西#歐冠#姆巴佩#哈蘭德#德國#阿根廷#意大利#英格兰#2026世界杯#世界杯 ... 從1966到2026年：足球發源地英格蘭 ...",
+                    "source_info_link": "https://www.youtube.com/watch?v=AUmnATHqoYU",
+                    "icon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kSUuyLkPtpxXuyhoM0cTMDCCQN7w8upq_gZadp1ATYg6.png"
+                }
             },
-            "about_page_link": "https://www.google.com/search?q=About+https://www.xiaohongshu.com/explore?channel_type=web_note_detail_r10&tbm=ilp",
-            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.xiaohongshu.com%2Fexplore%3Fchannel_type%3Dweb_note_detail_r10",
+            "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=AUmnATHqoYU&tbm=ilp",
+            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DAUmnATHqoYU",
             "missing": [
-                "搜"
+                "2024",
+                "赛事"
             ],
-            "must_include": {
-                "word": "搜",
-                "link": "https://www.google.com/search?sca_esv=89d8bdbef1fc9dde&hl=zh-cn&gl=cn&q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E4%BB%8A%E6%97%A5%E7%83%AD+%22%E6%90%9C%22&sa=X&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQ5t4CegQIMBAB"
-            },
-            "source": "小红书"
+            "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRBSoMfFQntcvtZg0W25_3CCEa6yrI79mbriw",
+            "source": "YouTube · 足球元年"
         },
         {
             "position": 6,
-            "title": "今日热榜官网",
-            "link": "https://tophub.today/",
-            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://tophub.today/&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQFnoECBsQAQ",
-            "displayed_link": "https://tophub.today",
-            "favicon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AULei-8jqjR1wS2JMFeXvmSo.png",
-            "snippet": "今日热榜提供各站热榜聚合：微信、今日头条、百度、知乎、V2EX、微博、贴吧、豆瓣、天涯、虎扑、Github、抖音...追踪全网热点、简单高效阅读。",
+            "title": "谁将赢得2026年世界杯？最新赔率、热门球队与专家预测",
+            "link": "https://xtsupport.zendesk.com/hc/zh-cn/articles/56722956585881-%E8%B0%81%E5%B0%86%E8%B5%A2%E5%BE%972026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF-%E6%9C%80%E6%96%B0%E8%B5%94%E7%8E%87-%E7%83%AD%E9%97%A8%E7%90%83%E9%98%9F%E4%B8%8E%E4%B8%93%E5%AE%B6%E9%A2%84%E6%B5%8B",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://xtsupport.zendesk.com/hc/zh-cn/articles/56722956585881-%25E8%25B0%2581%25E5%25B0%2586%25E8%25B5%25A2%25E5%25BE%25972026%25E5%25B9%25B4%25E4%25B8%2596%25E7%2595%258C%25E6%259D%25AF-%25E6%259C%2580%25E6%2596%25B0%25E8%25B5%2594%25E7%258E%2587-%25E7%2583%25AD%25E9%2597%25A8%25E7%2590%2583%25E9%2598%259F%25E4%25B8%258E%25E4%25B8%2593%25E5%25AE%25B6%25E9%25A2%2584%25E6%25B5%258B&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQFnoECBAQAQ",
+            "displayed_link": "https://xtsupport.zendesk.com › zh-cn › articles › 56722...",
+            "favicon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kcIGWnZgEHM_Pg3OBV6NXnU.png",
+            "date": "2026年4月7日",
+            "snippet": "2026年世界杯承诺将是一次壮观的、对卓越足球的严峻考验。随着48支球队在一个巨大的大陆上展开角逐，这项赛事将以前所未有的方式挑战球员、主教练和预测 ...",
             "snippet_highlighted_words": [
-                "今日热",
-                "今日"
+                "2026年世界杯",
+                "赛事",
+                "预测"
             ],
             "about_this_result": {
                 "source": {
-                    "description": "今日热榜提供各站热榜聚合：微信、今日头条、百度、知乎、V2EX、微博、贴吧、豆瓣、天涯、虎扑、Github、抖音...追踪全网热点、简单高效阅读。",
-                    "source_info_link": "https://tophub.today/",
-                    "icon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUJT2hMOb1IXDxsl8Bqo1kG3nmG84GQYG2iKesIj0hob0.png"
+                    "description": "2026年世界杯承诺将是一次壮观的、对卓越足球的严峻考验。随着48支球队在一个巨大的大陆上展开角逐，这项赛事将以前所未有的方式挑战球员、主教练和预测\n ...",
+                    "source_info_link": "https://xtsupport.zendesk.com/hc/zh-cn/articles/56722956585881-%E8%B0%81%E5%B0%86%E8%B5%A2%E5%BE%972026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF-%E6%9C%80%E6%96%B0%E8%B5%94%E7%8E%87-%E7%83%AD%E9%97%A8%E7%90%83%E9%98%9F%E4%B8%8E%E4%B8%93%E5%AE%B6%E9%A2%84%E6%B5%8B",
+                    "icon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kXzlEoGyRDvj3YRbuK4SRbUJNR22I-B6U86ilSbHa9Hw.png"
                 },
                 "languages": [
                     "zh"
@@ -195,24 +419,33 @@
                     "CN"
                 ]
             },
-            "about_page_link": "https://www.google.com/search?q=About+https://tophub.today/&tbm=ilp",
-            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftophub.today%2F",
-            "source": "今日热榜"
+            "about_page_link": "https://www.google.com/search?q=About+https://xtsupport.zendesk.com/hc/zh-cn/articles/56722956585881-%E8%B0%81%E5%B0%86%E8%B5%A2%E5%BE%972026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF-%E6%9C%80%E6%96%B0%E8%B5%94%E7%8E%87-%E7%83%AD%E9%97%A8%E7%90%83%E9%98%9F%E4%B8%8E%E4%B8%93%E5%AE%B6%E9%A2%84%E6%B5%8B&tbm=ilp",
+            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fxtsupport.zendesk.com%2Fhc%2Fzh-cn%2Farticles%2F56722956585881-%25E8%25B0%2581%25E5%25B0%2586%25E8%25B5%25A2%25E5%25BE%25972026%25E5%25B9%25B4%25E4%25B8%2596%25E7%2595%258C%25E6%259D%25AF-%25E6%259C%2580%25E6%2596%25B0%25E8%25B5%2594%25E7%258E%2587-%25E7%2583%25AD%25E9%2597%25A8%25E7%2590%2583%25E9%2598%259F%25E4%25B8%258E%25E4%25B8%2593%25E5%25AE%25B6%25E9%25A2%2584%25E6%25B5%258B",
+            "missing": [
+                "2024"
+            ],
+            "must_include": {
+                "word": "2024",
+                "link": "https://www.google.com/search?sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&q=%222024%22+%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sa=X&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ5t4CegQIHRAB"
+            },
+            "source": "Zendesk"
         },
         {
             "position": 7,
-            "title": "小红书热搜榜单如何查询呢？ - 腾讯云开发者社区",
-            "link": "https://cloud.tencent.com/developer/news/2361033",
-            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cloud.tencent.com/developer/news/2361033&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQFnoECCUQAQ",
-            "displayed_link": "https://cloud.tencent.com › developer › news",
-            "favicon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUHQ3JzAu2wFGfjnrCtJGKDA.png",
-            "date": "2025年3月26日",
-            "snippet": "打开薯薯秀小程序，选择【查笔记】，点击热门笔记榜单，就可以按需选择不同数据维度查询榜单，帮助大家一键查询热门笔记，最快速发现热门内容。",
+            "title": "2026年世界杯- 目前的分档预测: r/soccer",
+            "link": "https://www.reddit.com/r/soccer/comments/1o7f5pa/world_cup_2026_current_projected_pots/?tl=zh-hans",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/soccer/comments/1o7f5pa/world_cup_2026_current_projected_pots/%3Ftl%3Dzh-hans&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQFnoECA8QAQ",
+            "displayed_link": "60+ 条评论 · 7个月前",
+            "favicon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kf4eOoSu046fctqPjcu5UCA.png",
+            "snippet": "2026年世界杯- 目前的分档预测 ; 第一档– 东道主+ 排名靠前 · 西班牙*, 1 ; 第二档 · 克罗地亚*, 11 ; 第三档 · 奥地利*, 25 ; 第四档– 附加赛+ 排名靠后 · 意大利 ...",
+            "snippet_highlighted_words": [
+                "2026年世界杯- 目前的分档预测"
+            ],
             "about_this_result": {
                 "source": {
-                    "description": "打开薯薯秀小程序，选择【查笔记】，点击热门笔记榜单，就可以按需选择不同数据维度查询榜单，帮助大家一键查询热门笔记，最快速发现热门内容。",
-                    "source_info_link": "https://cloud.tencent.com/developer/news/2361033",
-                    "icon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUIMzVV2TA1HcZxwlrIjW04D49YAmce_jxxqpoBOAG9T1.png"
+                    "description": "2026年世界杯- 目前的分档预测 ; 第一档– 东道主+ 排名靠前 · 西班牙*, 1 ; 第二档 · 克罗地亚*, 11 ; 第三档 · 奥地利*, 25 ; 第四档– 附加赛+ 排名靠后 · 意大利 ...",
+                    "source_info_link": "https://www.reddit.com/r/soccer/comments/1o7f5pa/world_cup_2026_current_projected_pots/?tl=zh-hans",
+                    "icon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kUuwAPE0sD_Thwtq6SWoX8tQI7AiEb2w1vqHf1MXmuRZ.png"
                 },
                 "languages": [
                     "zh"
@@ -221,27 +454,28 @@
                     "CN"
                 ]
             },
-            "about_page_link": "https://www.google.com/search?q=About+https://cloud.tencent.com/developer/news/2361033&tbm=ilp",
-            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcloud.tencent.com%2Fdeveloper%2Fnews%2F2361033",
-            "source": "腾讯云"
+            "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/soccer/comments/1o7f5pa/world_cup_2026_current_projected_pots/?tl=zh-hans&tbm=ilp",
+            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fsoccer%2Fcomments%2F1o7f5pa%2Fworld_cup_2026_current_projected_pots%2F%3Ftl%3Dzh-hans",
+            "source": "Reddit · r/soccer"
         },
         {
             "position": 8,
-            "title": "怎么用小红书热搜词抢流量？可领热词表格",
-            "link": "https://zhuanlan.zhihu.com/p/2000518212249461716",
-            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://zhuanlan.zhihu.com/p/2000518212249461716&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQFnoECEAQAQ",
-            "displayed_link": "https://zhuanlan.zhihu.com › ...",
-            "favicon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUIlfPF5vduGtlDkGoLLA1eQ.png",
-            "date": "2026年1月30日",
-            "snippet": "这篇文章就给大家整理了11个热门赛道的热搜词（最新一周），一起来看看吧！ 1️⃣美妆 两个核心趋势非常突出：一个是“新手友好”。“新手化妆教程”、“ ...",
+            "title": "FIFA世界杯2026：美国大量酒店房间仍空置，盛事经济可能 ...",
+            "link": "https://www.bbc.com/zhongwen/articles/c202gqlz0j9o/simp",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bbc.com/zhongwen/articles/c202gqlz0j9o/simp&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQFnoECEYQAQ",
+            "displayed_link": "https://www.bbc.com › zhongwen › articles › simp",
+            "favicon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kSVfudYDz9cSR6DAnC6H940.png",
+            "date": "6天前",
+            "snippet": "“爱彼迎”（Airbnb）则表示，本届世界杯有望成为“Airbnb历来最大规模的住宿活动”，将超越2024年巴黎奥运及残奥会。 至于酒店业，可能需要寄望于淘汰赛阶段的客流 ...",
             "snippet_highlighted_words": [
-                "热搜"
+                "世界杯",
+                "2024年"
             ],
             "about_this_result": {
                 "source": {
-                    "description": "这篇文章就给大家整理了11个热门赛道的热搜词（最新一周），一起来看看吧！ 1️⃣美妆 两个核心趋势非常突出：一个是“新手友好”。“新手化妆教程”、“ ...",
-                    "source_info_link": "https://zhuanlan.zhihu.com/p/2000518212249461716",
-                    "icon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUFZSVSTZq2U_WOhZf8_flsgy3I45Po_qBOsMeTAqUYUG.png"
+                    "description": "“爱彼迎”（Airbnb）则表示，本届世界杯有望成为“Airbnb历来最大规模的住宿活动”，将超越2024年巴黎奥运及残奥会。 至于酒店业，可能需要寄望于淘汰赛阶段的客流 ...",
+                    "source_info_link": "https://www.bbc.com/zhongwen/articles/c202gqlz0j9o/simp",
+                    "icon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kf9LhPL7Sw_qK1tv-brKIxtyNq8dxVWc-bWirJR2Vrgw.png"
                 },
                 "languages": [
                     "zh"
@@ -250,27 +484,30 @@
                     "CN"
                 ]
             },
-            "about_page_link": "https://www.google.com/search?q=About+https://zhuanlan.zhihu.com/p/2000518212249461716&tbm=ilp",
-            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fzhuanlan.zhihu.com%2Fp%2F2000518212249461716",
-            "source": "知乎专栏"
+            "about_page_link": "https://www.google.com/search?q=About+https://www.bbc.com/zhongwen/articles/c202gqlz0j9o/simp&tbm=ilp",
+            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bbc.com%2Fzhongwen%2Farticles%2Fc202gqlz0j9o%2Fsimp",
+            "source": "BBC"
         },
         {
             "position": 9,
-            "title": "冲击微博，小红书是时候对齐「热搜榜」了",
-            "link": "https://www.jiemian.com/article/12602968.html",
-            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.jiemian.com/article/12602968.html&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQFnoECEUQAQ",
-            "displayed_link": "https://www.jiemian.com › article",
-            "favicon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUGVtOJKx93TVFpAiHKCBm1s.png",
-            "date": "2025年4月11日",
-            "snippet": "借助热点榜，小红书可以串联起内容、搜索与交易三个场域。用户在点击相关内容话题后，可能触发带有购物属性的搜索，一种是根据用户需求衍生出的品牌产品，另一 ...",
+            "title": "2026年国际足联世界杯预选赛(亚洲区) - 维基百科",
+            "link": "https://zh.wikipedia.org/zh-cn/2026%E5%B9%B4%E5%9C%8B%E9%9A%9B%E8%B6%B3%E5%8D%94%E4%B8%96%E7%95%8C%E7%9B%83%E5%A4%96%E5%9C%8D%E8%B3%BD_(%E4%BA%9E%E6%B4%B2%E5%8D%80)",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://zh.wikipedia.org/zh-cn/2026%25E5%25B9%25B4%25E5%259C%258B%25E9%259A%259B%25E8%25B6%25B3%25E5%258D%2594%25E4%25B8%2596%25E7%2595%258C%25E7%259B%2583%25E5%25A4%2596%25E5%259C%258D%25E8%25B3%25BD_(%25E4%25BA%259E%25E6%25B4%25B2%25E5%258D%2580)&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQFnoECDoQAQ",
+            "displayed_link": "https://zh.wikipedia.org › zh-cn › 2026年國際足協世界...",
+            "favicon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kWxzS1c_IA2eaGiwkVyYbHI.png",
+            "snippet": "2026年国际足联世界杯预选赛亚洲区是作为亚洲足球联合会辖下成员国竞逐2026年国际足联世界杯参赛席位的赛事。亚足联一共获分配有八个直接出线席位和一个洲际附加赛席位 ...",
             "snippet_highlighted_words": [
-                "小红书"
+                "2026年",
+                "世界杯",
+                "2026年",
+                "世界杯",
+                "赛事"
             ],
             "about_this_result": {
                 "source": {
-                    "description": "借助热点榜，小红书\n可以串联起内容、搜索与交易三个场域。用户在点击相关内容话题后，可能触发带有购物属性的搜索，一种是根据用户需求衍生出的品牌产品，另一 ...",
-                    "source_info_link": "https://www.jiemian.com/article/12602968.html",
-                    "icon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUNZ1V5_5IrQIWa6AcnA8NSM1deYGBJVHgZRLGB97SWVp.png"
+                    "description": "2026年国际足联世界杯预选赛亚洲区是作为亚洲足球联合会辖下成员国竞逐2026年国际足联世界杯参赛席位的赛事\n。亚足联一共获分配有八个直接出线席位和一个洲际附加赛席位 ...",
+                    "source_info_link": "https://zh.wikipedia.org/zh-cn/2026%E5%B9%B4%E5%9C%8B%E9%9A%9B%E8%B6%B3%E5%8D%94%E4%B8%96%E7%95%8C%E7%9B%83%E5%A4%96%E5%9C%8D%E8%B3%BD_(%E4%BA%9E%E6%B4%B2%E5%8D%80)",
+                    "icon": "https://serpapi.com/searches/6a16c7bcf9c5e9b35427aa5e/images/Ijm5Silt96SUDA2YDMR6kWifKIaMJ7gAuC1WWmp-81K3vNUG-m32lMMBriwu_WVr.png"
                 },
                 "languages": [
                     "zh"
@@ -279,26 +516,33 @@
                     "CN"
                 ]
             },
-            "about_page_link": "https://www.google.com/search?q=About+https://www.jiemian.com/article/12602968.html&tbm=ilp",
-            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.jiemian.com%2Farticle%2F12602968.html",
-            "source": "Jiemian.com"
+            "about_page_link": "https://www.google.com/search?q=About+https://zh.wikipedia.org/zh-cn/2026%E5%B9%B4%E5%9C%8B%E9%9A%9B%E8%B6%B3%E5%8D%94%E4%B8%96%E7%95%8C%E7%9B%83%E5%A4%96%E5%9C%8D%E8%B3%BD_(%E4%BA%9E%E6%B4%B2%E5%8D%80)&tbm=ilp",
+            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fzh.wikipedia.org%2Fzh-cn%2F2026%25E5%25B9%25B4%25E5%259C%258B%25E9%259A%259B%25E8%25B6%25B3%25E5%258D%2594%25E4%25B8%2596%25E7%2595%258C%25E7%259B%2583%25E5%25A4%2596%25E5%259C%258D%25E8%25B3%25BD_%28%25E4%25BA%259E%25E6%25B4%25B2%25E5%258D%2580%29",
+            "missing": [
+                "预测"
+            ],
+            "must_include": {
+                "word": "预测",
+                "link": "https://www.google.com/search?sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF+%22%E9%A2%84%E6%B5%8B%22&sa=X&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ5t4CegQISRAB"
+            },
+            "source": "维基百科"
         },
         {
             "position": 10,
-            "title": "如何在小红书话题榜中发现热点？",
-            "link": "https://docs.feishu.cn/v/wiki/Mb2LwtMoeiwgGwkxqahccruNn5d/ad",
-            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://docs.feishu.cn/v/wiki/Mb2LwtMoeiwgGwkxqahccruNn5d/ad&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQFnoECD8QAQ",
-            "displayed_link": "https://docs.feishu.cn › wiki",
-            "favicon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUEVqPJZbUXMUny1vmOGHwKs.png",
-            "snippet": "「小红书榜单」可以分析追踪平台上的热门内容和趋势。用户可以查看每日更新的商品排行榜、直播热度榜、热门话题、优质笔记、知名品牌和影响力达人的排名。",
+            "title": "美加墨联合举办2026年世界杯足球赛",
+            "link": "https://archive-share.america.gov/zh-hans/sixteen-north-american-cities-to-host-the-2026-world-cup/",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://archive-share.america.gov/zh-hans/sixteen-north-american-cities-to-host-the-2026-world-cup/&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQFnoECEMQAQ",
+            "displayed_link": "https://archive-share.america.gov › zh-hans › sixteen-nor...",
+            "date": "2022年7月11日",
+            "snippet": "... 比赛和决赛的地点，国际足联将在稍后公布。据行内人士预测，开幕式和首场比赛很可能会在洛杉矶或墨西哥城举行，因为这两个城市之前都曾举办过世界杯决赛。",
             "snippet_highlighted_words": [
-                "小红书"
+                "预测",
+                "世界杯"
             ],
             "about_this_result": {
                 "source": {
-                    "description": "「小红书榜单」可以分析追踪平台上的热门内容和趋势。用户可以查看每日更新的商品排行榜、直播热度榜、热门话题、优质笔记、知名品牌和影响力达人的排名。",
-                    "source_info_link": "https://docs.feishu.cn/v/wiki/Mb2LwtMoeiwgGwkxqahccruNn5d/ad",
-                    "icon": "https://serpapi.com/searches/6a168a1371b492afc8a96ef3/images/Q00j0v_7EzuS03YzdS9AUDsVqLVDwmSz8esBAFdwlx0StKu-Uh_IR8zw_K2PrE88.png"
+                    "description": "... 比赛和决赛的地点，国际足联将在稍后公布。据行内人士预测，开幕式和首场比赛很可能会在洛杉矶或墨西哥城举行，因为这两个城市之前都曾举办过世界杯决赛。",
+                    "source_info_link": "https://archive-share.america.gov/zh-hans/sixteen-north-american-cities-to-host-the-2026-world-cup/"
                 },
                 "languages": [
                     "zh"
@@ -307,74 +551,60 @@
                     "CN"
                 ]
             },
-            "about_page_link": "https://www.google.com/search?q=About+https://docs.feishu.cn/v/wiki/Mb2LwtMoeiwgGwkxqahccruNn5d/ad&tbm=ilp",
-            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdocs.feishu.cn%2Fv%2Fwiki%2FMb2LwtMoeiwgGwkxqahccruNn5d%2Fad",
-            "source": "Lark"
+            "about_page_link": "https://www.google.com/search?q=About+https://archive-share.america.gov/zh-hans/sixteen-north-american-cities-to-host-the-2026-world-cup/&tbm=ilp",
+            "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Farchive-share.america.gov%2Fzh-hans%2Fsixteen-north-american-cities-to-host-the-2026-world-cup%2F",
+            "source": "ShareAmerica (.gov)"
         }
     ],
     "related_searches": [
         {
             "block_position": 1,
-            "query": "小红书热搜榜",
-            "link": "https://www.google.com/search?sca_esv=89d8bdbef1fc9dde&hl=zh-cn&gl=cn&q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E7%83%AD%E6%90%9C%E6%A6%9C&sa=X&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQ1QJ6BAg5EAE",
-            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E7%83%AD%E6%90%9C%E6%A6%9C"
+            "query": "2026世界杯冠军预测",
+            "link": "https://www.google.com/search?sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&q=2026%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%A0%E5%86%9B%E9%A2%84%E6%B5%8B&sa=X&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ1QJ6BAg-EAE",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2026%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%A0%E5%86%9B%E9%A2%84%E6%B5%8B"
         },
         {
             "block_position": 1,
-            "query": "小红书热搜词",
-            "link": "https://www.google.com/search?sca_esv=89d8bdbef1fc9dde&hl=zh-cn&gl=cn&q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E7%83%AD%E6%90%9C%E8%AF%8D&sa=X&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQ1QJ6BAg-EAE",
-            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E7%83%AD%E6%90%9C%E8%AF%8D"
+            "query": "2026世界杯夺冠赔率",
+            "link": "https://www.google.com/search?sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&q=2026%E4%B8%96%E7%95%8C%E6%9D%AF%E5%A4%BA%E5%86%A0%E8%B5%94%E7%8E%87&sa=X&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ1QJ6BAhIEAE",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2026%E4%B8%96%E7%95%8C%E6%9D%AF%E5%A4%BA%E5%86%A0%E8%B5%94%E7%8E%87"
         },
         {
             "block_position": 1,
-            "query": "小红书热门话题",
-            "link": "https://www.google.com/search?sca_esv=89d8bdbef1fc9dde&hl=zh-cn&gl=cn&q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E7%83%AD%E9%97%A8%E8%AF%9D%E9%A2%98&sa=X&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQ1QJ6BAg9EAE",
-            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E7%83%AD%E9%97%A8%E8%AF%9D%E9%A2%98"
-        },
-        {
-            "block_position": 1,
-            "query": "今日热榜github",
-            "link": "https://www.google.com/search?sca_esv=89d8bdbef1fc9dde&hl=zh-cn&gl=cn&q=%E4%BB%8A%E6%97%A5%E7%83%AD%E6%A6%9Cgithub&sa=X&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQ1QJ6BAg8EAE",
-            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=%E4%BB%8A%E6%97%A5%E7%83%AD%E6%A6%9Cgithub"
-        },
-        {
-            "block_position": 1,
-            "query": "今日熱搜榜",
-            "link": "https://www.google.com/search?sca_esv=89d8bdbef1fc9dde&hl=zh-cn&gl=cn&q=%E4%BB%8A%E6%97%A5%E7%86%B1%E6%90%9C%E6%A6%9C&sa=X&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQ1QJ6BAg6EAE",
-            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=%E4%BB%8A%E6%97%A5%E7%86%B1%E6%90%9C%E6%A6%9C"
-        },
-        {
-            "block_position": 1,
-            "query": "今日热榜rss",
-            "link": "https://www.google.com/search?sca_esv=89d8bdbef1fc9dde&hl=zh-cn&gl=cn&q=%E4%BB%8A%E6%97%A5%E7%83%AD%E6%A6%9Crss&sa=X&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQ1QJ6BAg4EAE",
-            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=%E4%BB%8A%E6%97%A5%E7%83%AD%E6%A6%9Crss"
-        },
-        {
-            "block_position": 1,
-            "query": "灰豚数据小红书",
-            "link": "https://www.google.com/search?sca_esv=89d8bdbef1fc9dde&hl=zh-cn&gl=cn&q=%E7%81%B0%E8%B1%9A%E6%95%B0%E6%8D%AE%E5%B0%8F%E7%BA%A2%E4%B9%A6&sa=X&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQ1QJ6BAg7EAE",
-            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=%E7%81%B0%E8%B1%9A%E6%95%B0%E6%8D%AE%E5%B0%8F%E7%BA%A2%E4%B9%A6"
-        },
-        {
-            "block_position": 1,
-            "query": "小红书数据",
-            "link": "https://www.google.com/search?sca_esv=89d8bdbef1fc9dde&hl=zh-cn&gl=cn&q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E6%95%B0%E6%8D%AE&sa=X&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQ1QJ6BAg3EAE",
-            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E6%95%B0%E6%8D%AE"
+            "query": "2026世界杯赛程",
+            "link": "https://www.google.com/search?sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&q=2026%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E7%A8%8B&sa=X&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ1QJ6BAhBEAE",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2026%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E7%A8%8B"
         }
     ],
     "pagination": {
         "current": 1,
-        "next": "https://www.google.com/search?q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E4%BB%8A%E6%97%A5%E7%83%AD%E6%90%9C&sca_esv=89d8bdbef1fc9dde&hl=zh-cn&gl=cn&ei=E4oWaoLQLcKVwbkPrvCK4Qs&start=10&sa=N&sstk=AU9db-B7MmRt4K3dkALA_XrL0bZuxU8cUjCsqIjE350jbFIeuvMOXDlB3OG87sCtBSnrkRN1BIKkaJdb872CqgL5Fj2ScC9eNLPYCQ&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQ8NMDegQIMRAG",
+        "next": "https://www.google.com/search?q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&ei=v8cWapj1IenbkdUPlJ702Q8&start=10&sa=N&sstk=AU9db-CRO2MOv1KqRDbUemFqNNF0j97Fhh1Tesjx18mPtKSxBwCsKvl2p-p_s0ZRTq6G2r-byPVERu3_285m58fNsAYkucEdihd-ww&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ8NMDegQINxAW",
         "other_pages": {
-            "2": "https://www.google.com/search?q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E4%BB%8A%E6%97%A5%E7%83%AD%E6%90%9C&sca_esv=89d8bdbef1fc9dde&hl=zh-cn&gl=cn&ei=E4oWaoLQLcKVwbkPrvCK4Qs&start=10&sa=N&sstk=AU9db-B7MmRt4K3dkALA_XrL0bZuxU8cUjCsqIjE350jbFIeuvMOXDlB3OG87sCtBSnrkRN1BIKkaJdb872CqgL5Fj2ScC9eNLPYCQ&ved=2ahUKEwjCpY_j5tiUAxXCSjABHS64IrwQ8tMDegQIMRAE"
+            "2": "https://www.google.com/search?q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&ei=v8cWapj1IenbkdUPlJ702Q8&start=10&sa=N&sstk=AU9db-CRO2MOv1KqRDbUemFqNNF0j97Fhh1Tesjx18mPtKSxBwCsKvl2p-p_s0ZRTq6G2r-byPVERu3_285m58fNsAYkucEdihd-ww&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ8tMDegQINxAE",
+            "3": "https://www.google.com/search?q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&ei=v8cWapj1IenbkdUPlJ702Q8&start=20&sa=N&sstk=AU9db-CRO2MOv1KqRDbUemFqNNF0j97Fhh1Tesjx18mPtKSxBwCsKvl2p-p_s0ZRTq6G2r-byPVERu3_285m58fNsAYkucEdihd-ww&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ8tMDegQINxAG",
+            "4": "https://www.google.com/search?q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&ei=v8cWapj1IenbkdUPlJ702Q8&start=30&sa=N&sstk=AU9db-CRO2MOv1KqRDbUemFqNNF0j97Fhh1Tesjx18mPtKSxBwCsKvl2p-p_s0ZRTq6G2r-byPVERu3_285m58fNsAYkucEdihd-ww&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ8tMDegQINxAI",
+            "5": "https://www.google.com/search?q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&ei=v8cWapj1IenbkdUPlJ702Q8&start=40&sa=N&sstk=AU9db-CRO2MOv1KqRDbUemFqNNF0j97Fhh1Tesjx18mPtKSxBwCsKvl2p-p_s0ZRTq6G2r-byPVERu3_285m58fNsAYkucEdihd-ww&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ8tMDegQINxAK",
+            "6": "https://www.google.com/search?q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&ei=v8cWapj1IenbkdUPlJ702Q8&start=50&sa=N&sstk=AU9db-CRO2MOv1KqRDbUemFqNNF0j97Fhh1Tesjx18mPtKSxBwCsKvl2p-p_s0ZRTq6G2r-byPVERu3_285m58fNsAYkucEdihd-ww&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ8tMDegQINxAM",
+            "7": "https://www.google.com/search?q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&ei=v8cWapj1IenbkdUPlJ702Q8&start=60&sa=N&sstk=AU9db-CRO2MOv1KqRDbUemFqNNF0j97Fhh1Tesjx18mPtKSxBwCsKvl2p-p_s0ZRTq6G2r-byPVERu3_285m58fNsAYkucEdihd-ww&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ8tMDegQINxAO",
+            "8": "https://www.google.com/search?q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&ei=v8cWapj1IenbkdUPlJ702Q8&start=70&sa=N&sstk=AU9db-CRO2MOv1KqRDbUemFqNNF0j97Fhh1Tesjx18mPtKSxBwCsKvl2p-p_s0ZRTq6G2r-byPVERu3_285m58fNsAYkucEdihd-ww&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ8tMDegQINxAQ",
+            "9": "https://www.google.com/search?q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&ei=v8cWapj1IenbkdUPlJ702Q8&start=80&sa=N&sstk=AU9db-CRO2MOv1KqRDbUemFqNNF0j97Fhh1Tesjx18mPtKSxBwCsKvl2p-p_s0ZRTq6G2r-byPVERu3_285m58fNsAYkucEdihd-ww&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ8tMDegQINxAS",
+            "10": "https://www.google.com/search?q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&sca_esv=cdb5a6f2b39051e1&hl=zh-cn&gl=cn&ei=v8cWapj1IenbkdUPlJ702Q8&start=90&sa=N&sstk=AU9db-CRO2MOv1KqRDbUemFqNNF0j97Fhh1Tesjx18mPtKSxBwCsKvl2p-p_s0ZRTq6G2r-byPVERu3_285m58fNsAYkucEdihd-ww&ved=2ahUKEwjY0KrLodmUAxXpbaQEHRQPPfsQ8tMDegQINxAU"
         }
     },
     "serpapi_pagination": {
         "current": 1,
-        "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E4%BB%8A%E6%97%A5%E7%83%AD%E6%90%9C&start=10",
-        "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E4%BB%8A%E6%97%A5%E7%83%AD%E6%90%9C&start=10",
+        "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&start=10",
+        "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&start=10",
         "other_pages": {
-            "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E4%BB%8A%E6%97%A5%E7%83%AD%E6%90%9C&start=10"
+            "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&start=10",
+            "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&start=20",
+            "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&start=30",
+            "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&start=40",
+            "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&start=50",
+            "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&start=60",
+            "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&start=70",
+            "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&start=80",
+            "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=cn&google_domain=google.com&hl=zh-cn&q=2024%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E8%B5%9B%E4%BA%8B+2026%E5%B9%B4%E4%B8%96%E7%95%8C%E6%9D%AF%E9%A2%84%E6%B5%8B&start=90"
         }
     }
 }

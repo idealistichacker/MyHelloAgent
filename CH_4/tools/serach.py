@@ -1,6 +1,7 @@
 from serpapi import SerpApiClient
 import os
 import json # 别忘了导入 json 模块
+import re
 
 def search(query: str) -> str:
     """
@@ -24,7 +25,9 @@ def search(query: str) -> str:
         client = SerpApiClient(params)
         results = client.get_dict()
         # --- 保存为 .md 文档的逻辑 ---
-        filename = "search_results.md"
+        # 兼容文件名中不允许出现的特殊字符
+        safe_q = re.sub(r'[\\/:*?"<>|]', "", query)[:10]
+        filename = f"{safe_q}_search_results.md"
         try:
             with open(filename, "w", encoding="utf-8") as f:
                 # 1. 写入一个标题

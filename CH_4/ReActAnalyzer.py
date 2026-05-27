@@ -79,6 +79,7 @@ class AnalyzerAgent(ReActAgent):
             self._log_md("5. 工具解析结果", f"Tool Name: {tool_name}\nTool Input: {tool_input}")
             
             if tool_name and tool_input:
+                print("Debug", "啊啊啊啊啊啊，我死了", tool_name, "啊啊啊啊啊我活了", tool_input)
                 tool_function = self.tool_executor.getTool(tool_name)
                 if tool_function:
                     observation = tool_function(tool_input)
@@ -92,6 +93,7 @@ class AnalyzerAgent(ReActAgent):
             # 6. 更新历史记录日志
             self.history.append(f"Action: {action}")
             self.history.append(f"Observation: {observation}")
+            #注意这里的"\n"
             self._log_md("7. 更新后的历史记录 (History 累加)", "\n".join(self.history))
             
         # 循环结束，执行保存操作
