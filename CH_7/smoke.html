@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>反重力·流光溢彩流体极光舱</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #020204; /* 极致纯黑底色 */
+            overflow: hidden;
+            width: 100vw;
+            height: 100vh;
+        }
+        canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            display: block;
+            pointer-events: none;
+            /* 💡 惊艳魔法 1：加大 CSS 模糊滤镜，让物理烟丝完美气化融合为霓虹极光 */
+            filter: blur(14px); 
+        }
+        .ui-layer {
+            position: relative;
+            z-index: 10;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #ffffff;
+            font-family: 'Segoe UI', sans-serif;
+            font-weight: 900;
+            pointer-events: none;
+            user-select: none;
+        }
+        h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(45deg, #00f0ff, #ff007f, #7000ff, #ffaa00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 8px;
+            text-shadow: 0 0 40px rgba(255, 0, 127, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ui-layer">
+        <h1>ULTIMATE NEON FLUID</h1>
+    </div>
+
+    <canvas id="ultimateCanvas"></canvas>
+
+    <script>
+        const canvas = document.getElementById('ultimateCanvas');
+        const ctx = canvas.getContext('2d');
+
+        function resize() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resize);
+        resize();
+
+        const particles = [];
+        let hueGlobal = 0; // 全局彩虹色谱指针
+
+        // 物理惯性：追踪鼠标位移速度
+        let lastMouseX = 0;
+        let lastMouseY = 0;
+        let mouseVx = 0;
+        let mouseVy = 0;
+
+        class UltimateParticle {
+            constructor(x, y, hue, initVx, initVy) {
+                this.x = x;
+                this.y = y;
+                this.hue = hue;
+                
+                // 🛠️ 物理动量 1：注入鼠标甩动的真实初始冲量（附带散射微调）
+                this.vx = initVx * 0.45 + (Math.random() - 0.5) * 2;
+                this.vy = initVy * 0.45 + (Math.random() - 0.5) * 2;
+                
+                // 🛠️ 物理动量 2：微观湍流噪声种子
+                this.noiseSeed = Math.random() * 100;
+                this.noiseSpeed = Math.random() * 0.06 + 0.02;
+                
+                // 彻底告别小气：大幅拉高初始体积与生存周期
+                this.size = Math.random() * 25 + 25; 
+                this.maxLife = Math.random() * 80 + 60; 
+                this.life = this.maxLife;
+            }
+
+            update() {
+                // 🛠️ 物理动量 3：空气粘滞阻力，让高速挥出的烟雾产生极为性感的“急停顿挫感”
+                this.vx *= 0.93;
+                this.vy *= 0.93;
+                
+                // 🛠️ 物理动量 4：热空气对流恒定上浮加速度
+                this.vy -= 0.16; 
+                
+                // 🛠️ 物理动量 5：三角函数复合湍流，使烟雾上浮时展现出丝滑绕线、曲折回旋的轻盈灵魂
+                this.vx += Math.sin(this.life * this.noiseSpeed + this.noiseSeed) * 0.35;
+                
+                this.x += this.vx;
+                this.y += this.vy;
+                this.life--;
+                this.size += 0.9; // 后期体积呈气态剧烈膨胀变淡
+            }
+
+            draw() {
+                ctx.save();
+                // 💡 绚丽魔法 1：加色法混合模式。重叠的彩色波纹在此处发生光强叠加，碰撞出高亮霓虹！
+                ctx.globalCompositeOperation = 'lighter';
+                ctx.beginPath();
+                
+                // 二次方衰减曲线，完美模拟现实中气流后期“迅速蒸发融合”的虚无轻盈感
+                const progress = this.life / this.maxLife;
+                const alpha = Math.pow(progress, 2); 
+
+                // 极致径向点光源渐变：多层色相环重叠
+                const gradient = ctx.createRadialGradient(
+                    this.x, this.y, 0,
+                    this.x, this.y, this.size
+                );
+                // 核心亮区
+                gradient.addColorStop(0, `hsla(${this.hue}, 100%, 65%, ${alpha * 0.35})`);
+                // 光谱发散层
+                gradient.addColorStop(0.2, `hsla(${this.hue + 35}, 100%, 55%, ${alpha * 0.12})`);
+                // 边缘羽化蒸发
+                gradient.addColorStop(1, `hsla(${this.hue}, 100%, 40%, 0)`);
+
+                ctx.fillStyle = gradient;
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            }
+        }
+
+        window.addEventListener('mousemove', (e) => {
+            // 计算高频帧率下的鼠标位移物理速度
+            mouseVx = e.clientX - lastMouseX;
+            mouseVy = e.clientY - lastMouseY;
+            
+            lastMouseX = e.clientX;
+            lastMouseY = e.clientY;
+
+            // 每次挥动疯狂注入 6 个具备流体物理基因的高饱和度彩色粒子
+            for (let i = 0; i < 6; i++) {
+                particles.push(new UltimateParticle(e.clientX, e.clientY, hueGlobal, mouseVx, mouseVy));
+            }
+            // 彩虹光谱步进
+            hueGlobal = (hueGlobal + 2.5) % 360;
+        });
+
+        function animateLoop() {
+            // 💡 绚丽魔法 2：告别清空画布！改用极高阶的半透明覆盖刷墙法。
+            // 每一帧保留一部分上一帧的色彩残像，从而在空间中拉出流光溢彩的动态流体拖尾！
+            ctx.save();
+            ctx.globalCompositeOperation = 'source-over';
+            ctx.fillStyle = 'rgba(2, 2, 4, 0.08)'; // 8%的极低不透明度，营造长效顺滑的发光尾迹
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            ctx.restore();
+
+            // 逆向遍历防塌陷
+            for (let i = particles.length - 1; i >= 0; i--) {
+                const p = particles[i];
+                p.update();
+                p.draw();
+
+                if (p.life <= 0) {
+                    particles.splice(i, 1);
+                }
+            }
+            requestAnimationFrame(animateLoop);
+        }
+
+        animateLoop();
+    </script>
+</body>
+</html>
